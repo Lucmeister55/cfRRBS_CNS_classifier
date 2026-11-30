@@ -1,0 +1,12 @@
+{
+  "title": "cfRRBS_CNS_classifier: CNS tumor classification from cf-RRBS methylation data",
+  "description": "Code for the cf-RRBS CNS tumor classifier: CpG cluster definitions, reference atlas construction, NNLS deconvolution, class and subclass calls, and a simulated toy dataset.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Visser, Luca", "affiliation": "Ghent University", "orcid": "0009-0008-6955-4390"},
+    {"name": "De Wilde, Jilke", "affiliation": "Ghent University", "orcid": "0000-0003-0392-7162"},
+    {"name": "De Preter, Katleen", "affiliation": "Ghent University", "orcid": "0000-0002-7726-5096"}
+  ],
+  "keywords": ["cf-RRBS", "DNA methylation", "CNS tumors", "deconvolution", "classification"]
+}
