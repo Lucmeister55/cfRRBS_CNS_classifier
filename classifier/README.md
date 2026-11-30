@@ -1,4 +1,4 @@
-# cfRRBSvsEPIC
+# classifier
 
 DNA methylation-based classification of CNS tumors from cf-RRBS data by NNLS deconvolution against reference profiles built from methylation arrays.
 
@@ -29,7 +29,7 @@ The script prints the class and subclass call, T1 − T2 margin and T1 score for
 ## Pipeline
 
 ```
-cluster_samples.py (cfRRBS_clusters)
+clusters/cluster_samples.py
    ├─ reference arrays → prepMeth_atlas_refs.py   → class-level atlas + subclassifier atlases
    └─ test samples     → prepMeth_atlas_BT.py     → test matrix (clusters with ≥ 30× depth)
                          prepMeth_atlas_array.py  → test matrix from array samples (optional)
@@ -53,7 +53,7 @@ deconvolve_nnls.py (each atlas) → results_methAtlas.py --flat-regroup --hybrid
 
 ## Step 1 — Cluster samples
 
-Run `cluster_samples.py` from cfRRBS_clusters separately for the reference arrays (`--array` or `--dat`) and for the cf-RRBS test samples (`--NGS`). Each run writes `samples_clustered.csv` (mean β per cluster; columns `<subclass>_<sample id>`) and `metadata_clusters.csv` (probe count per cluster for arrays, `<sample> count`; read depth for sequencing data, `<sample> depth`).
+Run `clusters/cluster_samples.py` separately for the reference arrays (`--array` or `--dat`) and for the cf-RRBS test samples (`--NGS`). Each run writes `samples_clustered.csv` (mean β per cluster; columns `<subclass>_<sample id>`) and `metadata_clusters.csv` (probe count per cluster for arrays, `<sample> count`; read depth for sequencing data, `<sample> depth`).
 
 Reference column names must start with the SturgeonV2 label followed by the sample identifier (`_GSM…`, `_DNA…` or a Sentrix ID `_<10–12 digits>_R..C..`); the label is used to group samples into atlas columns.
 

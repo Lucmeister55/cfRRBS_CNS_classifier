@@ -1,4 +1,4 @@
-# cfRRBS_clusters
+# clusters
 
 CpG cluster definitions for cfRRBS methylation profiling, and a script to aggregate sample methylation values per cluster.
 
