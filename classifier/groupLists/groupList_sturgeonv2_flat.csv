@@ -1,0 +1,98 @@
+class,subtype,name,entity
+ATRT_MYC,ATRT_MYC,"atypical teratoid/rhabdoid tumor, subclass MYC",other CNS embryonal tumors
+ATRT_SHH,ATRT_SHH,"atypical teratoid/rhabdoid tumor, subclass SHH",other CNS embryonal tumors
+ATRT_TYR,ATRT_TYR,"atypical teratoid/rhabdoid tumor, subclass TYR",other CNS embryonal tumors
+A_IDH_HG,A_IDH_HG,"astrocytoma high grade, IDH-mutant",adult-type diffuse gliomas
+A_IDH_LG,A_IDH_LG,"astrocytoma low grade, IDH-mutant",adult-type diffuse gliomas
+CAUDEQU_NET,CAUDEQU_NET,cauda equina neuroendocrine tumor / paraganglioma,cranial and paraspinal nerve tumors
+CHORDM,CHORDM,chordoma,"mesenchymal, non-meningothelial tumors"
+CH_GL,CH_GL,chordoid glioma of the third ventricle,circumscribed astrocytic gliomas
+CN,CN,central neurocytoma,glioneuronal and neuronal tumors
+CNS_BCOR,CNS_BCOR,CNS high-grade neuroepithelial tumor with BCOR alteration,other CNS embryonal tumors
+CNS_NB_FOXR2,CNS_NB_FOXR2,CNS neuroblastoma with FOXR2 activation,other CNS embryonal tumors
+CNS_SARC_CIC,CNS_SARC_CIC,CNS Ewing sarcoma family tumor with CIC alteration,"mesenchymal, non-meningothelial tumors"
+CNS_SARC_DICER,CNS_SARC_DICER,CNS sarcoma with DICER1 alteration,"mesenchymal, non-meningothelial tumors"
+CONTR_ADENOPIT,CONTR_ADENOPIT,"control tissue, pituitary gland anterior lobe",control tissue
+CONTR_CEBM,CONTR_CEBM,"control tissue, cerebellar hemisphere",control tissue
+CONTR_HEMI,CONTR_HEMI,"control tissue, hemispheric cortex",control tissue
+CONTR_HYPTHAL,CONTR_HYPTHAL,"control tissue, hypothalamus",control tissue
+CONTR_INFLAM,CONTR_INFLAM,"control tissue, inflammatory tumor microenvironment",control tissue
+CONTR_PINEAL,CONTR_PINEAL,"control tissue, pineal gland",control tissue
+CONTR_PONS,CONTR_PONS,"control tissue, pons",control tissue
+CONTR_REACT,CONTR_REACT,"control tissue, reactive tumor microenvironment",control tissue
+CONTR_WM,CONTR_WM,"control tissue, white matter",control tissue
+CPC,CPC,choroid plexus carcinoma,choroid plexus tumors
+CPH_ADM,CPH_ADM,"craniopharyngioma, adamantinomatous",tumors of the sellar region
+CPH_PAP,CPH_PAP,"craniopharyngioma, papillary",tumors of the sellar region
+CPP,CPP,choroid plexus papilloma,choroid plexus tumors
+DGONC,DGONC,"low-grade glioma, diffuse with oligodendroglioma-like features",glioneuronal and neuronal tumors
+DG_MYB,DG_MYB,"low-grade glioma, MYB/MYBL1-altered",pediatric-type diffuse low-grade gliomas
+DHG_G34,DHG_G34,"pediatric high-grade glioma, H3.3 G34-mutant",pediatric-type diffuse high-grade gliomas
+DIG_DIA,DIG_DIA,desmoplastic infantile glioma / astrocytoma,glioneuronal and neuronal tumors
+DLBCL,DLBCL,diffuse large B-cell lymphoma,hematolymphoid tumors
+DLGNT,DLGNT,diffuse leptomeningeal glioneuronal tumor,glioneuronal and neuronal tumors
+DMG_K27,DMG_K27,"diffuse midline glioma, H3 K27-altered",pediatric-type diffuse high-grade gliomas
+DNT,DNT,"low-grade glioma, dysembryoplastic neuroepithelial tumor",glioneuronal and neuronal tumors
+ENB,ENB,esthesioneuroblastoma,other CNS embryonal tumors
+EPN_MPE,EPN_MPE,"ependymoma, myxopapillary",ependymal tumors
+EPN_PFA,EPN_PFA,"ependymoma, posterior fossa group A",ependymal tumors
+EPN_PFB,EPN_PFB,"ependymoma, posterior fossa group B",ependymal tumors
+EPN_SPINE,EPN_SPINE,"ependymoma, spinal",ependymal tumors
+EPN_SPINE_MYCN,EPN_SPINE_MYCN,"ependymoma, spinal MYCN-amplified",ependymal tumors
+EPN_ST_ZFTA,EPN_ST_ZFTA,"ependymoma, supratentorial ZFTA-fused",ependymal tumors
+EPN_YAP,EPN_YAP,"ependymoma, YAP-fused",ependymal tumors
+ETMR,ETMR,embryonal tumor with multilayered rosettes,other CNS embryonal tumors
+ET_PLAG,ET_PLAG,embryonal tumor with PLAG1 alteration,other CNS embryonal tumors
+EVNCYT,EVNCYT,extraventricular neurocytoma,glioneuronal and neuronal tumors
+EWS,EWS,Ewing sarcoma,"mesenchymal, non-meningothelial tumors"
+GBM_CBM,GBM_CBM,"glioblastoma, IDH wildtype, cerebellar",adult-type diffuse gliomas
+GBM_MES,GBM_MES,"glioblastoma, IDH wildtype, subclass mesenchymal",adult-type diffuse gliomas
+GBM_RTK1,GBM_RTK1,"glioblastoma, IDH wildtype, subclass RTK I",adult-type diffuse gliomas
+GBM_RTK2,GBM_RTK2,"glioblastoma, IDH wildtype, subclass RTK II",adult-type diffuse gliomas
+GCT_GERM,GCT_GERM,"germ cell tumor, germinoma",germ cell tumors
+GCT_TERA,GCT_TERA,"germ cell tumor, teratoma",germ cell tumors
+GCT_YOLKSAC,GCT_YOLKSAC,"germ cell tumor, yolk sac",germ cell tumors
+GG,GG,"low-grade glioma, ganglioglioma",glioneuronal and neuronal tumors
+HGAP,HGAP,high-grade astrocytoma with piloid features,circumscribed astrocytic gliomas
+HGG_PED,HGG_PED,pediatric high-grade glioma,pediatric-type diffuse high-grade gliomas
+HGG_PED_MYCN,HGG_PED_MYCN,"pediatric high-grade glioma, MYCN-amplified",pediatric-type diffuse high-grade gliomas
+HGNET,HGNET,CNS high-grade neuroepithelial tumor with MN1 alteration,circumscribed astrocytic gliomas
+HMB,HMB,hemangioblastoma,"mesenchymal, non-meningothelial tumors"
+IHG,IHG,infantile hemispheric glioma,pediatric-type diffuse high-grade gliomas
+LCH,LCH,Langerhans cell histiocytosis,hematolymphoid tumors
+LIPN,LIPN,cerebellar liponeurocytoma,glioneuronal and neuronal tumors
+MB_G3,MB_G3,"medulloblastoma, group 3",medulloblastoma
+MB_G4,MB_G4,"medulloblastoma, group 4",medulloblastoma
+MB_SHH,MB_SHH,"medulloblastoma, SHH",medulloblastoma
+MB_WNT,MB_WNT,"medulloblastoma, WNT",medulloblastoma
+MELN,MELN,melanocytoma,melanocytic tumors
+MET_MEL,MET_MEL,melanoma,metastases to the CNS
+MNG_BEN,MNG_BEN,"meningioma, benign",meningiomas
+MNG_INT,MNG_INT,"meningioma, intermediate",meningiomas
+MNG_MAL,MNG_MAL,"meningioma, malignant",meningiomas
+MNG_SMARCE1,MNG_SMARCE1,"meningioma, SMARCE1-mutant",meningiomas
+MPNST,MPNST,malignant peripheral nerve sheath tumor,cranial and paraspinal nerve tumors
+NB,NB,neuroblastoma,other CNS embryonal tumors
+NET_PATZ,NET_PATZ,neuroepithelial tumor with PATZ1 rearrangement,glioneuronal and neuronal tumors
+NET_PLAGL,NET_PLAGL,neuroepithelial tumor with PLAGL rearrangement,glioneuronal and neuronal tumors
+NFIB_PLEX,NFIB_PLEX,"plexus tumor, NFIB-altered",cranial and paraspinal nerve tumors
+O_IDH,O_IDH,"oligodendroglioma, IDH-mutant 1p/19q-codeleted",adult-type diffuse gliomas
+PA,PA,pilocytic astrocytoma,circumscribed astrocytic gliomas
+PB,PB,pineoblastoma,pineal tumors
+PIN_RB,PIN_RB,pineoblastoma / intracranial retinoblastoma,pineal tumors
+PITAD_ACTH,PITAD_ACTH,"pituitary adenoma, ACTH",tumors of the sellar region
+PITAD_GON,PITAD_GON,"pituitary adenoma, gonadotroph",tumors of the sellar region
+PITAD_PRL,PITAD_PRL,"pituitary adenoma, prolactin",tumors of the sellar region
+PITAD_STH,PITAD_STH,"pituitary adenoma, STH",tumors of the sellar region
+PITAD_TSH,PITAD_TSH,"pituitary adenoma, TSH",tumors of the sellar region
+PITUI_SCO_GCT,PITUI_SCO_GCT,pituicytoma / granular cell tumor / spindle cell oncocytoma,tumors of the sellar region
+PLASMACYT,PLASMACYT,plasmacytoma,hematolymphoid tumors
+PPTID,PPTID,pineal parenchymal tumor of intermediate differentiation,pineal tumors
+PTPR,PTPR,papillary tumor of the pineal region,pineal tumors
+PXA,PXA,pleomorphic xanthoastrocytoma,circumscribed astrocytic gliomas
+RGNT,RGNT,"low-grade glioma, rosette-forming glioneuronal tumor",glioneuronal and neuronal tumors
+RMS,RMS,rhabdomyosarcoma,"mesenchymal, non-meningothelial tumors"
+SCHWN,SCHWN,schwannoma,cranial and paraspinal nerve tumors
+SEGA,SEGA,subependymal giant cell astrocytoma,circumscribed astrocytic gliomas
+SFT_HMPC,SFT_HMPC,solitary fibrous tumor / hemangiopericytoma,"mesenchymal, non-meningothelial tumors"
+SUBEPN,SUBEPN,subependymoma,ependymal tumors

@@ -1,0 +1,6 @@
+# project-specific group lists stay local; only the two used by the published model are distributed
+classifier/groupLists/*
+!classifier/groupLists/groupList_sturgeonv2_flat.csv
+!classifier/groupLists/groupList_sturgeonv2_hd128sf.csv
+__pycache__/
+classifier/example/output/

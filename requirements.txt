@@ -1,0 +1,7 @@
+# Tested with Python 3.9.19 (classifier/) and Python 3.11 (clusters/)
+pandas>=2.0,<2.3      # tested 2.2.2
+numpy>=1.24,<2        # tested 1.26.4
+scipy>=1.10           # tested 1.13.0
+scikit-learn>=1.2     # tested 1.4.2
+matplotlib>=3.7       # tested 3.8.4
+pybedtools>=0.9       # clusters/ only; tested 0.10.0; requires the BEDTools binaries (tested 2.31) on PATH
